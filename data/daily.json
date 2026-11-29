@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-28T18:53:58.034Z",
+  "updatedAt": "2026-11-29T00:34:02.959Z",
   "repos": [
     {
       "name": "Marvisak/VIctory",
       "url": "https://github.com/Marvisak/VIctory",
-      "stars": 14105,
+      "stars": 14172,
       "desc": "An attempt at running GTA VI on PC"
     },
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "stars": 6297,
+      "stars": 6921,
       "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included."
     },
     {
       "name": "fxceless/victory-fork",
       "url": "https://github.com/fxceless/victory-fork",
-      "stars": 3379,
+      "stars": 3384,
       "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
     },
     {
       "name": "ProjectLeonida/mandy",
       "url": "https://github.com/ProjectLeonida/mandy",
-      "stars": 3209,
+      "stars": 3267,
       "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
     },
     {
       "name": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "stars": 2874,
+      "stars": 2971,
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
     },
     {
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 2749,
+      "stars": 2964,
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
     },
     {
       "name": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "stars": 2511,
+      "stars": 2621,
       "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)"
     },
     {
-      "name": "os6/nospeaker",
-      "url": "https://github.com/os6/nospeaker",
-      "stars": 2013,
-      "desc": "make your macbook's trackpad talk using its haptic motor"
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1800,
+      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
     },
     {
-      "name": "crhywun/g1-acq",
-      "url": "https://github.com/crhywun/g1-acq",
-      "stars": 1854,
-      "desc": ""
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars": 1773,
+      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
     },
     {
-      "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "stars": 1782,
-      "desc": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in"
+      "name": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "stars": 1772,
+      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface."
     }
   ],
   "rates": {
-    "date": "Sat, 28 Nov 2026",
+    "date": "Sun, 29 Nov 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149905
+        "value": 0.149814
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.137052
+        "value": 0.136939
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 23.925318
+        "value": 23.90832
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.114484
+        "value": 0.114399
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.173916
+        "value": 1.173006
       }
     ]
   }
