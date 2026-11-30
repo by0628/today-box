@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-11-29T17:45:05.535Z",
+  "updatedAt": "2026-11-30T00:05:53.215Z",
   "repos": [
-    {
-      "name": "Marvisak/VIctory",
-      "url": "https://github.com/Marvisak/VIctory",
-      "stars": 14324,
-      "desc": "An attempt at running GTA VI on PC"
-    },
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "stars": 8705,
+      "stars": 9360,
       "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included."
     },
     {
       "name": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 3543,
+      "stars": 3690,
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
-    },
-    {
-      "name": "ProjectLeonida/mandy",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "stars": 3484,
-      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
-    },
-    {
-      "name": "fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "stars": 3402,
-      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
     },
     {
       "name": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "stars": 3373,
+      "stars": 3534,
       "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more."
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "stars": 3400,
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
     },
     {
       "name": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "stars": 3143,
+      "stars": 3286,
       "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
     },
     {
-      "name": "DeadInternetStudios/100x-engineer-skill",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "stars": 2199,
-      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": 1937,
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
     },
     {
       "name": "Leaf82770/windows-mica-backdrop-customizer",
       "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "stars": 1809,
+      "stars": 1836,
       "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
     },
     {
       "name": "quartzdev666/windows-pdf-editor",
       "url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "stars": 1779,
+      "stars": 1803,
       "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface."
+    },
+    {
+      "name": "Codelab781/windows-clipboard-sync-manager",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "stars": 1766,
+      "desc": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing."
+    },
+    {
+      "name": "ZigZagBoi1/ScarlettPort",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "stars": 1721,
+      "desc": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files."
     }
   ],
   "rates": {
-    "date": "Sun, 29 Nov 2026",
+    "date": "Mon, 30 Nov 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149814
+        "value": 0.150062
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.136939
+        "value": 0.137218
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 23.90832
+        "value": 23.946998
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.114399
+        "value": 0.114593
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.173006
+        "value": 1.174942
       }
     ]
   }
