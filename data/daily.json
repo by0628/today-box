@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-01T10:49:51.310Z",
+  "updatedAt": "2026-12-02T08:56:15.923Z",
   "repos": [
     {
-      "name": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "stars": 11177,
-      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included."
-    },
-    {
-      "name": "alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 4402,
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
-    },
-    {
-      "name": "Reukix/Reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "stars": 4362,
-      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
-    },
-    {
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "stars": 4355,
-      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "stars": 4679,
+      "desc": ""
     },
     {
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": 3424,
+      "stars": 3833,
       "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-    },
-    {
-      "name": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": 2576,
-      "desc": ""
     },
     {
       "name": "readmet3xt-lab/foxhound",
       "url": "https://github.com/readmet3xt-lab/foxhound",
-      "stars": 2170,
-      "desc": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title."
+      "stars": 2974,
+      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files."
     },
     {
-      "name": "Leaf82770/windows-mica-backdrop-customizer",
-      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "stars": 2139,
-      "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
+      "name": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "stars": 1725,
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
     },
     {
-      "name": "quartzdev666/windows-pdf-editor",
-      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "stars": 2118,
-      "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface."
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "stars": 1638,
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
-      "name": "hollow-445/windows-keyboard-manager",
-      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-      "stars": 2038,
-      "desc": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions."
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "stars": 1601,
+      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
+    },
+    {
+      "name": "DoubleGhosty/cool_fox",
+      "url": "https://github.com/DoubleGhosty/cool_fox",
+      "stars": 1249,
+      "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1161,
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "stars": 1129,
+      "desc": ""
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "stars": 1085,
+      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
     }
   ],
   "rates": {
-    "date": "Tue, 01 Dec 2026",
+    "date": "Wed, 02 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149979
+        "value": 0.149761
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.137764
+        "value": 0.137761
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 23.955383
+        "value": 24.013216
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115003
+        "value": 0.114978
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.174543
+        "value": 1.173815
       }
     ]
   }
