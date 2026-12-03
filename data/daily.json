@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-02T08:56:15.923Z",
+  "updatedAt": "2026-12-03T11:28:20.294Z",
   "repos": [
     {
       "name": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": 4679,
+      "stars": 5986,
       "desc": ""
     },
     {
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": 3833,
-      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-    },
-    {
-      "name": "readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "stars": 2974,
-      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files."
-    },
-    {
-      "name": "sol1560/Captae",
-      "url": "https://github.com/sol1560/Captae",
-      "stars": 1725,
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 2702,
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": 1638,
+      "stars": 1933,
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
-    },
-    {
-      "name": "beautifulrem/tdl-next",
-      "url": "https://github.com/beautifulrem/tdl-next",
-      "stars": 1601,
-      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
-    },
-    {
-      "name": "DoubleGhosty/cool_fox",
-      "url": "https://github.com/DoubleGhosty/cool_fox",
-      "stars": 1249,
-      "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV"
-    },
-    {
-      "name": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "stars": 1161,
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
     },
     {
       "name": "lobomfz/VIctory-xmem",
       "url": "https://github.com/lobomfz/VIctory-xmem",
-      "stars": 1129,
+      "stars": 1665,
       "desc": ""
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 1597,
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1159,
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
     },
     {
       "name": "gokayfem/glsl-studies",
       "url": "https://github.com/gokayfem/glsl-studies",
-      "stars": 1085,
+      "stars": 1140,
       "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview."
+    },
+    {
+      "name": "ZiZc3/VI-Patch",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "stars": 1125,
+      "desc": "VI patches for PS5"
+    },
+    {
+      "name": "eikkapine/jaxe",
+      "url": "https://github.com/eikkapine/jaxe",
+      "stars": 1051,
+      "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0."
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1026,
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     }
   ],
   "rates": {
-    "date": "Wed, 02 Dec 2026",
+    "date": "Thu, 03 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149761
+        "value": 0.149814
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.137761
+        "value": 0.138178
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.013216
+        "value": 24.110499
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.114978
+        "value": 0.115183
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.173815
+        "value": 1.173927
       }
     ]
   }
