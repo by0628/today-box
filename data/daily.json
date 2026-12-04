@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T07:51:13.310Z",
+  "updatedAt": "2026-12-04T16:56:35.396Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 6055,
+      "stars": 7164,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 2505,
+      "stars": 3000,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": 2146,
+      "stars": 2263,
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
       "name": "lobomfz/VIctory-xmem",
       "url": "https://github.com/lobomfz/VIctory-xmem",
-      "stars": 1931,
-      "desc": ""
-    },
-    {
-      "name": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "stars": 1160,
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
-    },
-    {
-      "name": "paipiange/uncensored-nsfw-ai-zh",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1150,
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-    },
-    {
-      "name": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1069,
+      "stars": 2025,
       "desc": ""
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 897,
+      "stars": 1248,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1204,
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1159,
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1089,
+      "desc": ""
     },
     {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 875,
+      "stars": 928,
       "desc": "去你妈的限速，百度网盘不限速下载！"
     },
     {
-      "name": "wespreadjam/openaeo",
-      "url": "https://github.com/wespreadjam/openaeo",
-      "stars": 858,
-      "desc": ""
+      "name": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "stars": 895,
+      "desc": "Native desktop apps in Rust, rendered on the CPU."
     }
   ],
   "rates": {
