@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T16:56:35.396Z",
+  "updatedAt": "2026-12-04T23:52:39.557Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 7164,
+      "stars": 7689,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 3000,
+      "stars": 3154,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": 2263,
+      "stars": 2294,
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
     },
     {
       "name": "lobomfz/VIctory-xmem",
       "url": "https://github.com/lobomfz/VIctory-xmem",
-      "stars": 2025,
+      "stars": 2084,
       "desc": ""
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1248,
+      "stars": 1387,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1204,
+      "stars": 1214,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
       "name": "Wangdev0/ebti",
       "url": "https://github.com/Wangdev0/ebti",
-      "stars": 1159,
+      "stars": 1161,
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
     },
     {
       "name": "EchoStretch/kstuff-ng",
       "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1089,
+      "stars": 1099,
       "desc": ""
-    },
-    {
-      "name": "Futureppo/fuck_baidunetdisk",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 928,
-      "desc": "去你妈的限速，百度网盘不限速下载！"
     },
     {
       "name": "DEEIX-AI/cpui",
       "url": "https://github.com/DEEIX-AI/cpui",
-      "stars": 895,
+      "stars": 989,
       "desc": "Native desktop apps in Rust, rendered on the CPU."
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "stars": 946,
+      "desc": "去你妈的限速，百度网盘不限速下载！"
     }
   ],
   "rates": {
