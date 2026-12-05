@@ -1,30 +1,48 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-05T17:09:10.340Z",
+  "updatedAt": "2026-12-05T23:15:31.405Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 9183,
+      "stars": 9676,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 3604,
+      "stars": 3694,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1615,
+      "stars": 1635,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+    },
+    {
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "stars": 1615,
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": 1552,
+      "desc": "MCP Filesystem Tools"
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1251,
+      "stars": 1254,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1163,
+      "desc": ""
     },
     {
       "name": "Wangdev0/ebti",
@@ -33,33 +51,15 @@
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
     },
     {
-      "name": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1148,
-      "desc": ""
-    },
-    {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 1087,
+      "stars": 1105,
       "desc": "去你妈的限速，百度网盘不限速下载！"
-    },
-    {
-      "name": "MiniMax-AI/MiniMax-M4",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "stars": 1009,
-      "desc": ""
-    },
-    {
-      "name": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "stars": 997,
-      "desc": "MCP Filesystem Tools"
     },
     {
       "name": "seeARMS/keystone",
       "url": "https://github.com/seeARMS/keystone",
-      "stars": 978,
+      "stars": 1072,
       "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
     }
   ],
