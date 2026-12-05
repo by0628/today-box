@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-04T23:52:39.557Z",
+  "updatedAt": "2026-12-05T07:37:08.500Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 7689,
+      "stars": 8187,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 3154,
+      "stars": 3375,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
-    },
-    {
-      "name": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": 2294,
-      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
-    },
-    {
-      "name": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "stars": 2084,
-      "desc": ""
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1387,
+      "stars": 1494,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1214,
+      "stars": 1230,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
       "name": "Wangdev0/ebti",
       "url": "https://github.com/Wangdev0/ebti",
-      "stars": 1161,
+      "stars": 1162,
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
     },
     {
       "name": "EchoStretch/kstuff-ng",
       "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1099,
+      "stars": 1127,
       "desc": ""
-    },
-    {
-      "name": "DEEIX-AI/cpui",
-      "url": "https://github.com/DEEIX-AI/cpui",
-      "stars": 989,
-      "desc": "Native desktop apps in Rust, rendered on the CPU."
     },
     {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 946,
+      "stars": 988,
       "desc": "去你妈的限速，百度网盘不限速下载！"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 948,
+      "desc": ""
+    },
+    {
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "stars": 921,
+      "desc": ""
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 901,
+      "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device."
     }
   ],
   "rates": {
-    "date": "Fri, 04 Dec 2026",
+    "date": "Sat, 05 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149848
+        "value": 0.149687
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.138563
+        "value": 0.138427
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.08922
+        "value": 24.07682
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115556
+        "value": 0.115466
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.173849
+        "value": 1.172616
       }
     ]
   }
