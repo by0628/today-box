@@ -1,29 +1,29 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-05T07:37:08.500Z",
+  "updatedAt": "2026-12-05T17:09:10.340Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 8187,
+      "stars": 9183,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 3375,
+      "stars": 3604,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1494,
+      "stars": 1615,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1230,
+      "stars": 1251,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
@@ -35,32 +35,32 @@
     {
       "name": "EchoStretch/kstuff-ng",
       "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1127,
+      "stars": 1148,
       "desc": ""
     },
     {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 988,
+      "stars": 1087,
       "desc": "去你妈的限速，百度网盘不限速下载！"
     },
     {
       "name": "MiniMax-AI/MiniMax-M4",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "stars": 948,
+      "stars": 1009,
       "desc": ""
     },
     {
-      "name": "wespreadjam/openaeo",
-      "url": "https://github.com/wespreadjam/openaeo",
-      "stars": 921,
-      "desc": ""
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": 997,
+      "desc": "MCP Filesystem Tools"
     },
     {
-      "name": "antfu/img-auto-parallax",
-      "url": "https://github.com/antfu/img-auto-parallax",
-      "stars": 901,
-      "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device."
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "stars": 978,
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
     }
   ],
   "rates": {
