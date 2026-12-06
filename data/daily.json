@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-06T07:24:14.556Z",
+  "updatedAt": "2026-12-06T17:03:44.729Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 10276,
+      "stars": 10917,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 3891,
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
-      "stars": 3121,
+      "stars": 4656,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 4224,
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "stars": 1983,
+      "stars": 2377,
       "desc": "MCP Filesystem Tools"
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1659,
+      "stars": 1701,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
-    },
-    {
-      "name": "paipiange/uncensored-nsfw-ai-zh",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1271,
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
       "name": "rinbayconra1977/mit-institute-free-ai-api",
       "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "stars": 1227,
+      "stars": 1521,
       "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
     },
     {
       "name": "okimesem1983/blender-ai-mcp-addon",
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "stars": 1208,
+      "stars": 1487,
       "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "stars": 1402,
+      "desc": "Making things with agents."
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1285,
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 1201,
+      "stars": 1263,
       "desc": "去你妈的限速，百度网盘不限速下载！"
-    },
-    {
-      "name": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1183,
-      "desc": ""
     }
   ],
   "rates": {
