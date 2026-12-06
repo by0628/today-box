@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-05T23:15:31.405Z",
+  "updatedAt": "2026-12-06T07:24:14.556Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 9676,
+      "stars": 10276,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 3694,
+      "stars": 3891,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
-    },
-    {
-      "name": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1635,
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
       "name": "gamingwithhomie/larp",
       "url": "https://github.com/gamingwithhomie/larp",
-      "stars": 1615,
+      "stars": 3121,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
     },
     {
       "name": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "stars": 1552,
+      "stars": 1983,
       "desc": "MCP Filesystem Tools"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "stars": 1659,
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1254,
+      "stars": 1271,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
-      "name": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1163,
-      "desc": ""
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "stars": 1227,
+      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
     },
     {
-      "name": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "stars": 1162,
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "stars": 1208,
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
     },
     {
       "name": "Futureppo/fuck_baidunetdisk",
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 1105,
+      "stars": 1201,
       "desc": "去你妈的限速，百度网盘不限速下载！"
     },
     {
-      "name": "seeARMS/keystone",
-      "url": "https://github.com/seeARMS/keystone",
-      "stars": 1072,
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1183,
+      "desc": ""
     }
   ],
   "rates": {
-    "date": "Sat, 05 Dec 2026",
+    "date": "Sun, 06 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149687
+        "value": 0.149569
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.138427
+        "value": 0.138348
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.07682
+        "value": 24.059129
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115466
+        "value": 0.115412
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.172616
+        "value": 1.171445
       }
     ]
   }
