@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-07T07:58:08.442Z",
+  "updatedAt": "2026-12-07T21:49:10.305Z",
   "repos": [
     {
-      "name": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "stars": 11765,
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 12602,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "stars": 6918,
+      "stars": 9035,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 4653,
+      "stars": 5008,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "stars": 2710,
+      "stars": 2956,
       "desc": "MCP Filesystem Tools"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 2244,
+      "desc": "Game-Anything: Play Games. Learn Anything"
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1749,
+      "stars": 1806,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
-      "name": "okimesem1983/blender-ai-mcp-addon",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "stars": 1580,
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 1430,
+      "desc": "An Agent Skill for making pixel art games and animations"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "stars": 1366,
+      "desc": ""
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1308,
+      "stars": 1350,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
       "name": "seeARMS/keystone",
       "url": "https://github.com/seeARMS/keystone",
-      "stars": 1227,
+      "stars": 1308,
       "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
-    },
-    {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 1217,
-      "desc": "Game-Anything: Play Games. Learn Anything"
-    },
-    {
-      "name": "MiniMax-AI/MiniMax-M4",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "stars": 1141,
-      "desc": ""
     }
   ],
   "rates": {
