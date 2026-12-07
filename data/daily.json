@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-06T23:18:37.570Z",
+  "updatedAt": "2026-12-07T07:58:08.442Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "stars": 11162,
+      "stars": 11765,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
-      "name": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "stars": 5623,
+      "name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "stars": 6918,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 4421,
+      "stars": 4653,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "stars": 2536,
+      "stars": 2710,
       "desc": "MCP Filesystem Tools"
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1713,
+      "stars": 1749,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
-    },
-    {
-      "name": "ibelick/skills",
-      "url": "https://github.com/ibelick/skills",
-      "stars": 1698,
-      "desc": "Making things with agents."
     },
     {
       "name": "okimesem1983/blender-ai-mcp-addon",
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "stars": 1574,
+      "stars": 1580,
       "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1289,
+      "stars": 1308,
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
     },
     {
-      "name": "Futureppo/fuck_baidunetdisk",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "stars": 1270,
-      "desc": "去你妈的限速，百度网盘不限速下载！"
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "stars": 1227,
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
     },
     {
-      "name": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
-      "stars": 1213,
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 1217,
+      "desc": "Game-Anything: Play Games. Learn Anything"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1141,
       "desc": ""
     }
   ],
   "rates": {
-    "date": "Sun, 06 Dec 2026",
+    "date": "Mon, 07 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149569
+        "value": 0.149835
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.138348
+        "value": 0.138517
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.059129
+        "value": 24.08529
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115412
+        "value": 0.115462
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.171445
+        "value": 1.173947
       }
     ]
   }
