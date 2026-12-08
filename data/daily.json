@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-07T21:49:10.305Z",
+  "updatedAt": "2026-12-08T07:39:17.128Z",
   "repos": [
     {
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "stars": 12602,
+      "stars": 13158,
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "stars": 9035,
+      "stars": 10025,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
     },
     {
       "name": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 5008,
+      "stars": 5262,
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
-    },
-    {
-      "name": "openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "stars": 2956,
-      "desc": "MCP Filesystem Tools"
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 2244,
+      "stars": 2929,
       "desc": "Game-Anything: Play Games. Learn Anything"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "stars": 1960,
+      "desc": ""
     },
     {
       "name": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1806,
+      "stars": 1840,
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
     },
     {
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
-      "stars": 1430,
+      "stars": 1642,
       "desc": "An Agent Skill for making pixel art games and animations"
     },
     {
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": 1366,
+      "name": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "stars": 1328,
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1203,
       "desc": ""
     },
     {
-      "name": "paipiange/uncensored-nsfw-ai-zh",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "stars": 1350,
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-    },
-    {
-      "name": "seeARMS/keystone",
-      "url": "https://github.com/seeARMS/keystone",
-      "stars": 1308,
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+      "name": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "stars": 1128,
+      "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单"
     }
   ],
   "rates": {
-    "date": "Mon, 07 Dec 2026",
+    "date": "Tue, 08 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149835
+        "value": 0.149708
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.138517
+        "value": 0.137992
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.08529
+        "value": 24.034746
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115462
+        "value": 0.115309
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.173947
+        "value": 1.172777
       }
     ]
   }
