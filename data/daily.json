@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-08T20:21:19.900Z",
+  "updatedAt": "2026-12-09T05:40:09.308Z",
   "repos": [
-    {
-      "name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "stars": 13784,
-      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
-    },
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "stars": 11679,
+      "stars": 12520,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 5688,
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 3500,
+      "stars": 3694,
       "desc": "Game-Anything: Play Games. Learn Anything"
     },
     {
       "name": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": 2313,
+      "stars": 2451,
       "desc": ""
     },
     {
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
-      "stars": 1901,
+      "stars": 2041,
       "desc": "An Agent Skill for making pixel art games and animations"
     },
     {
-      "name": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1870,
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 1460,
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": 1451,
+      "desc": "Curated list of awesome Claude trading resources."
     },
     {
       "name": "google-deepmind/formal-papers",
       "url": "https://github.com/google-deepmind/formal-papers",
-      "stars": 1389,
+      "stars": 1421,
       "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
     },
     {
       "name": "atomsprout/vphone-windows",
       "url": "https://github.com/atomsprout/vphone-windows",
-      "stars": 1266,
+      "stars": 1348,
       "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
     },
     {
       "name": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "stars": 1259,
+      "stars": 1258,
+      "desc": ""
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1237,
       "desc": ""
     }
   ],
   "rates": {
-    "date": "Tue, 08 Dec 2026",
+    "date": "Wed, 09 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149708
+        "value": 0.149591
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.137992
+        "value": 0.137833
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.034746
+        "value": 24.044229
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115309
+        "value": 0.11514
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.172777
+        "value": 1.171477
       }
     ]
   }
