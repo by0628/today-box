@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-09T20:45:12.257Z",
+  "updatedAt": "2026-12-10T09:31:12.705Z",
   "repos": [
     {
       "name": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "stars": 13898,
+      "stars": 14867,
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 4548,
+      "stars": 5419,
       "desc": "Game-Anything: Play Games. Learn Anything"
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "stars": 3325,
+      "stars": 4027,
       "desc": "Curated list of awesome Claude trading resources."
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 2954,
+      "desc": "Open an app. You're in iOS."
     },
     {
       "name": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": 2628,
+      "stars": 2756,
       "desc": ""
     },
     {
       "name": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "stars": 2384,
+      "stars": 2558,
       "desc": ""
     },
     {
       "name": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
-      "stars": 2239,
+      "stars": 2326,
       "desc": "An Agent Skill for making pixel art games and animations"
     },
     {
       "name": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword",
-      "stars": 1775,
+      "stars": 1965,
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
-    },
-    {
-      "name": "atomsprout/vphone-windows",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "stars": 1529,
-      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
     },
     {
       "name": "QwinkleTee/fastsh",
       "url": "https://github.com/QwinkleTee/fastsh",
-      "stars": 1527,
+      "stars": 1764,
       "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
     },
     {
-      "name": "google-deepmind/formal-papers",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "stars": 1458,
-      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4"
+      "name": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "stars": 1671,
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
     }
   ],
   "rates": {
-    "date": "Wed, 09 Dec 2026",
+    "date": "Thu, 10 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149591
+        "value": 0.149577
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.137833
+        "value": 0.137579
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.044229
+        "value": 24.108816
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.11514
+        "value": 0.114801
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.171477
+        "value": 1.170894
       }
     ]
   }
