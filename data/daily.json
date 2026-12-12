@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-11T20:46:54.009Z",
+  "updatedAt": "2026-12-12T11:01:47.545Z",
   "repos": [
-    {
-      "name": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "stars": 16032,
-      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
-    },
     {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "stars": 7828,
+      "stars": 9028,
       "desc": "Open an app. You're in iOS."
     },
     {
       "name": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 6197,
+      "stars": 6346,
       "desc": "Game-Anything: Play Games. Learn Anything"
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 4732,
+      "stars": 5422,
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "stars": 4339,
+      "stars": 4388,
       "desc": "Curated list of awesome Claude trading resources."
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "stars": 3388,
-      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
-    },
-    {
-      "name": "Covex-Code/covex-neuron",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "stars": 3372,
-      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
     },
     {
       "name": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "stars": 3200,
+      "stars": 4315,
       "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
     },
     {
-      "name": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": 2990,
-      "desc": ""
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "stars": 3573,
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
     },
     {
       "name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 2588,
+      "stars": 2784,
       "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "stars": 2771,
+      "desc": ""
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 2583,
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "stars": 2495,
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
     }
   ],
   "rates": {
-    "date": "Fri, 11 Dec 2026",
+    "date": "Sat, 12 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149517
+        "value": 0.149432
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.138408
+        "value": 0.138526
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.146059
+        "value": 24.119364
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115426
+        "value": 0.115667
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.171067
+        "value": 1.170213
       }
     ]
   }
