@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-12T11:01:47.545Z",
+  "updatedAt": "2026-12-13T02:49:36.335Z",
   "repos": [
     {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "stars": 9028,
+      "stars": 10220,
       "desc": "Open an app. You're in iOS."
-    },
-    {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 6346,
-      "desc": "Game-Anything: Play Games. Learn Anything"
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 5422,
+      "stars": 5826,
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "stars": 4388,
+      "stars": 4448,
       "desc": "Curated list of awesome Claude trading resources."
-    },
-    {
-      "name": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "stars": 4315,
-      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
     },
     {
       "name": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "stars": 3573,
+      "stars": 3671,
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 2784,
-      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
     },
     {
       "name": "QwenLM/Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
-      "stars": 2771,
+      "stars": 2951,
       "desc": ""
     },
     {
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "stars": 2583,
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 2917,
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
     },
     {
       "name": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
-      "stars": 2495,
+      "stars": 2883,
       "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 2686,
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "stars": 2556,
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+    },
+    {
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 1670,
+      "desc": "Deterministic simulation and model-based testing. Verify your code."
     }
   ],
   "rates": {
-    "date": "Sat, 12 Dec 2026",
+    "date": "Sun, 13 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149432
+        "value": 0.149352
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.138526
+        "value": 0.138474
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.119364
+        "value": 24.103626
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.115667
+        "value": 0.115616
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.170213
+        "value": 1.169399
       }
     ]
   }
