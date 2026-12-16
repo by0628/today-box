@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-16T01:05:44.272Z",
+  "updatedAt": "2026-12-16T12:20:16.540Z",
   "repos": [
-    {
-      "name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 7008,
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-    },
     {
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "stars": 6850,
+      "stars": 13319,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 7077,
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "stars": 2968,
+      "stars": 3020,
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
     },
     {
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": 2713,
+      "stars": 2836,
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
     },
     {
       "name": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
-      "stars": 2084,
+      "stars": 2164,
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
     },
     {
       "name": "petergpt/cpp-3d-styles",
       "url": "https://github.com/petergpt/cpp-3d-styles",
-      "stars": 1963,
+      "stars": 2052,
       "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
     },
     {
       "name": "anomalyco/tear",
       "url": "https://github.com/anomalyco/tear",
-      "stars": 1896,
+      "stars": 1930,
       "desc": "Deterministic simulation and model-based testing. Verify your code."
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": 1626,
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "name": "lostfnm/hotd0g",
       "url": "https://github.com/lostfnm/hotd0g",
-      "stars": 1219,
+      "stars": 1566,
       "desc": ""
     },
     {
       "name": "51bodila/awesome-chatgpt-trading",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "stars": 1120,
+      "stars": 1141,
       "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
-    },
-    {
-      "name": "huami1314/Facet",
-      "url": "https://github.com/huami1314/Facet",
-      "stars": 996,
-      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
     }
   ],
   "rates": {
