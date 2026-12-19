@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-19T10:42:57.081Z",
+  "updatedAt": "2026-12-19T15:52:14.020Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "stars": 32069,
+      "stars": 32877,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "stars": 14806,
+      "stars": 17948,
       "desc": ""
     },
     {
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": 5919,
+      "stars": 6051,
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
-    },
-    {
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "stars": 3699,
-      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 3523,
+      "stars": 4204,
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "stars": 3835,
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "stars": 3165,
+      "stars": 3680,
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
     {
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
-      "stars": 2164,
+      "stars": 2213,
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
     },
     {
       "name": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
-      "stars": 1545,
+      "stars": 1587,
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
+    },
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 1440,
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com"
     },
     {
       "name": "cayden970207/nb3-pixel-character-craft",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "stars": 1221,
+      "stars": 1235,
       "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
-    },
-    {
-      "name": "51bodila/101-percent-of-astra-6.3",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-      "stars": 1157,
-      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
     }
   ],
   "rates": {
