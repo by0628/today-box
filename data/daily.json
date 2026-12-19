@@ -1,53 +1,53 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-19T19:47:52.524Z",
+  "updatedAt": "2026-12-19T22:58:48.045Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "stars": 33441,
+      "stars": 33689,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "stars": 19705,
+      "stars": 20608,
       "desc": ""
     },
     {
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": 6129,
+      "stars": 6172,
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 4893,
+      "stars": 5265,
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "stars": 3960,
+      "stars": 4073,
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
     {
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "stars": 3915,
+      "stars": 3979,
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
     },
     {
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
-      "stars": 2234,
+      "stars": 2238,
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
     },
     {
       "name": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
-      "stars": 1608,
+      "stars": 1615,
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
     },
     {
@@ -57,10 +57,10 @@
       "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com"
     },
     {
-      "name": "51bodila/101-percent-of-astra-6.3",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-      "stars": 1254,
-      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": 1406,
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     }
   ],
   "rates": {
