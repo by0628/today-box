@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-18T23:39:29.149Z",
+  "updatedAt": "2026-12-19T05:00:57.680Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "stars": 30527,
+      "stars": 31214,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "stars": 7761,
+      "stars": 11300,
       "desc": ""
     },
     {
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": 5665,
+      "stars": 5777,
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "stars": 3268,
+      "stars": 3463,
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
-    },
-    {
-      "name": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "stars": 2486,
-      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 2252,
+      "stars": 2833,
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "stars": 2154,
+      "stars": 2519,
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
     {
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
-      "stars": 2026,
+      "stars": 2088,
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
     },
     {
       "name": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
-      "stars": 1460,
+      "stars": 1502,
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
     },
     {
-      "name": "huami1314/Facet",
-      "url": "https://github.com/huami1314/Facet",
-      "stars": 1324,
-      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 1201,
+      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "stars": 1059,
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
     }
   ],
   "rates": {
-    "date": "Fri, 18 Dec 2026",
+    "date": "Sat, 19 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.148964
+        "value": 0.149024
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.139126
+        "value": 0.139466
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.082028
+        "value": 24.105813
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.116635
+        "value": 0.116697
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.166939
+        "value": 1.16765
       }
     ]
   }
