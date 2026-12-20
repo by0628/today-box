@@ -1,53 +1,59 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-19T22:58:48.045Z",
+  "updatedAt": "2026-12-20T01:52:15.598Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "stars": 33689,
+      "stars": 33912,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
     },
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "stars": 20608,
+      "stars": 21188,
       "desc": ""
     },
     {
       "name": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "stars": 6172,
+      "stars": 6209,
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 5265,
+      "stars": 5573,
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
       "name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "stars": 4073,
+      "stars": 4192,
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
     },
     {
       "name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "stars": 3979,
-      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+      "stars": 4030,
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
     },
     {
       "name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
-      "stars": 2238,
+      "stars": 2260,
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": 2012,
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     },
     {
       "name": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
-      "stars": 1615,
+      "stars": 1626,
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
     },
     {
@@ -55,42 +61,36 @@
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "stars": 1442,
       "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com"
-    },
-    {
-      "name": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "stars": 1406,
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     }
   ],
   "rates": {
-    "date": "Sat, 19 Dec 2026",
+    "date": "Sun, 20 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149024
+        "value": 0.148954
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.139466
+        "value": 0.139338
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.105813
+        "value": 24.087383
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.116697
+        "value": 0.116625
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.16765
+        "value": 1.166862
       }
     ]
   }
