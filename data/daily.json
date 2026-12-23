@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-23T07:11:58.579Z",
+  "updatedAt": "2026-12-23T15:45:26.662Z",
   "repos": [
     {
       "name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "stars": 31808,
+      "stars": 32141,
       "desc": ""
     },
     {
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "stars": 22543,
+      "stars": 23200,
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     },
     {
       "name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 10729,
+      "stars": 10901,
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
     },
     {
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "stars": 3208,
+      "stars": 3371,
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
     },
     {
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "stars": 2936,
+      "stars": 3333,
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
     },
     {
       "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-      "stars": 2238,
+      "stars": 2239,
       "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss"
     },
     {
       "name": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
-      "stars": 2063,
+      "stars": 2074,
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
     },
     {
       "name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "stars": 1743,
+      "stars": 1756,
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
     },
     {
       "name": "51bodila/101-percent-of-astra-6.3",
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-      "stars": 1549,
+      "stars": 1557,
       "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
     },
     {
-      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-      "stars": 1447,
-      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com"
+      "name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "stars": 1436,
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
     }
   ],
   "rates": {
