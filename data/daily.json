@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-25T03:02:07.903Z",
+  "updatedAt": "2026-12-25T10:20:56.244Z",
   "repos": [
     {
       "name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "stars": 24207,
+      "stars": 24469,
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
     },
     {
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "stars": 4278,
+      "stars": 4410,
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
-    },
-    {
-      "name": "PycKamil/skyfall",
-      "url": "https://github.com/PycKamil/skyfall",
-      "stars": 2682,
-      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
-    },
-    {
-      "name": "khanhduytran0/3uFPSync",
-      "url": "https://github.com/khanhduytran0/3uFPSync",
-      "stars": 2163,
-      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
-    },
-    {
-      "name": "cvhris144/uncensored-ai-photo-video-generators",
-      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-      "stars": 2096,
-      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
     },
     {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 1803,
+      "stars": 3289,
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "stars": 2811,
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 2295,
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "stars": 2169,
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
     },
     {
       "name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "stars": 1798,
+      "stars": 1802,
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
     },
     {
       "name": "vunokfertoas/codex-jailbreak",
       "url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "stars": 1557,
+      "stars": 1567,
       "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
     },
     {
       "name": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
-      "stars": 1537,
+      "stars": 1555,
       "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
     },
     {
-      "name": "khang99kl/ai-pentest",
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "stars": 1173,
-      "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
+      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "stars": 1469,
+      "desc": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deployment. 企业级 FDE 落地、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。"
     }
   ],
   "rates": {
