@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-25T22:47:49.527Z",
+  "updatedAt": "2026-12-26T02:56:41.816Z",
   "repos": [
-    {
-      "name": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "stars": 24685,
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
-    },
     {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 4766,
+      "stars": 5068,
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     },
     {
       "name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "stars": 4592,
+      "stars": 4686,
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
-    },
-    {
-      "name": "PycKamil/skyfall",
-      "url": "https://github.com/PycKamil/skyfall",
-      "stars": 2911,
-      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
-    },
-    {
-      "name": "cvhris144/uncensored-ai-photo-video-generators",
-      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-      "stars": 2555,
-      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
     },
     {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 2529,
+      "stars": 3055,
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
-      "name": "khanhduytran0/3uFPSync",
-      "url": "https://github.com/khanhduytran0/3uFPSync",
-      "stars": 2180,
-      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
-    },
-    {
-      "name": "Sudhendra/pretrain-index",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "stars": 1809,
-      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
-    },
-    {
-      "name": "RitOnchain/opentick",
-      "url": "https://github.com/RitOnchain/opentick",
-      "stars": 1622,
-      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 2596,
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
     },
     {
       "name": "vunokfertoas/codex-jailbreak",
       "url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "stars": 1577,
+      "stars": 1581,
       "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1203,
+      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+    },
+    {
+      "name": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "stars": 1203,
+      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab."
+    },
+    {
+      "name": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "stars": 1177,
+      "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "stars": 1160,
+      "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time."
+    },
+    {
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "stars": 948,
+      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich."
     }
   ],
   "rates": {
-    "date": "Fri, 25 Dec 2026",
+    "date": "Sat, 26 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149506
+        "value": 0.149509
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.139854
+        "value": 0.139816
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.210758
+        "value": 24.21731
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.11703
+        "value": 0.116897
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.171813
+        "value": 1.172014
       }
     ]
   }
