@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-29T09:27:22.118Z",
+  "updatedAt": "2026-12-29T17:56:22.352Z",
   "repos": [
     {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 11260,
+      "stars": 11803,
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 7901,
+      "stars": 8017,
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 6337,
+      "stars": 6629,
       "desc": "A code-first film studio written in Blood"
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 4530,
+      "stars": 4794,
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
     },
     {
       "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
       "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "stars": 3052,
+      "stars": 3378,
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/"
     },
     {
       "name": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars": 2814,
+      "stars": 3036,
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 2251,
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 2058,
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
       "name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
-      "stars": 1973,
+      "stars": 2029,
       "desc": "FTLC is a C and C++ compiler"
     },
     {
       "name": "canaone-ca/canada-one",
       "url": "https://github.com/canaone-ca/canada-one",
-      "stars": 1958,
+      "stars": 1956,
       "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
-    },
-    {
-      "name": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "stars": 1939,
-      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
-    },
-    {
-      "name": "brocketdesign/cat-cursor",
-      "url": "https://github.com/brocketdesign/cat-cursor",
-      "stars": 1572,
-      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
     }
   ],
   "rates": {
