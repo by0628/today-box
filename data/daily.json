@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-29T23:30:00.246Z",
+  "updatedAt": "2026-12-30T06:09:45.214Z",
   "repos": [
     {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 11994,
+      "stars": 12367,
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 8030,
+      "stars": 8118,
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 6831,
+      "stars": 7074,
       "desc": "A code-first film studio written in Blood"
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 4937,
+      "stars": 5081,
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-    },
-    {
-      "name": "LiteLoaderCC/LiteloaderCC",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars": 3096,
-      "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
-    },
-    {
-      "name": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "stars": 2375,
-      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 2205,
+      "stars": 2685,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 2647,
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2063,
+      "stars": 2087,
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
       "name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
-      "stars": 2052,
+      "stars": 2080,
       "desc": "FTLC is a C and C++ compiler"
     },
     {
       "name": "canaone-ca/canada-one",
       "url": "https://github.com/canaone-ca/canada-one",
-      "stars": 1956,
+      "stars": 1954,
       "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "stars": 1856,
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
     }
   ],
   "rates": {
-    "date": "Tue, 29 Dec 2026",
+    "date": "Wed, 30 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149441
+        "value": 0.149652
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.140007
+        "value": 0.140563
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.299097
+        "value": 24.356164
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.117038
+        "value": 0.117344
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.171247
+        "value": 1.172942
       }
     ]
   }
