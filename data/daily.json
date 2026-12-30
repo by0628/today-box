@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-30T14:22:45.258Z",
+  "updatedAt": "2026-12-30T21:17:12.356Z",
   "repos": [
     {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 12859,
+      "stars": 13115,
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
     {
       "name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 8221,
+      "stars": 8262,
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
     },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 7381,
+      "stars": 7637,
       "desc": "A code-first film studio written in Blood"
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 5286,
+      "stars": 5470,
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
     },
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 3283,
+      "stars": 3565,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 3016,
+      "stars": 3271,
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 2348,
+      "stars": 2627,
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
-    },
-    {
-      "name": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2134,
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
-    },
-    {
-      "name": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "stars": 2118,
-      "desc": "FTLC is a C and C++ compiler"
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 2090,
+      "stars": 2384,
       "desc": ""
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "stars": 2134,
+      "desc": "FTLC is a C and C++ compiler"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 2121,
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     }
   ],
   "rates": {
