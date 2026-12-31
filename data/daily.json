@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-30T21:17:12.356Z",
+  "updatedAt": "2026-12-31T02:36:01.250Z",
   "repos": [
-    {
-      "name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "stars": 13115,
-      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
-    },
-    {
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "stars": 8262,
-      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
-    },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 7637,
+      "stars": 7788,
       "desc": "A code-first film studio written in Blood"
     },
     {
       "name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 5470,
+      "stars": 5558,
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
     },
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 3565,
+      "stars": 3733,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 3271,
+      "stars": 3427,
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 2627,
+      "stars": 2738,
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 2384,
+      "stars": 2554,
       "desc": ""
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars": 2194,
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
     },
     {
       "name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
-      "stars": 2134,
+      "stars": 2164,
       "desc": "FTLC is a C and C++ compiler"
     },
     {
       "name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2121,
+      "stars": 2126,
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 1746,
+      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
     }
   ],
   "rates": {
-    "date": "Wed, 30 Dec 2026",
+    "date": "Thu, 31 Dec 2026",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149652
+        "value": 0.149804
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.140563
+        "value": 0.141265
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.356164
+        "value": 24.341305
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.117344
+        "value": 0.117915
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.172942
+        "value": 1.174646
       }
     ]
   }
