@@ -1,65 +1,65 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-01T08:10:14.626Z",
+  "updatedAt": "2027-01-01T16:44:00.825Z",
   "repos": [
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 4668,
+      "stars": 5118,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 4650,
+      "stars": 5023,
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 4338,
+      "stars": 4987,
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 3425,
+      "stars": 3578,
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 3044,
+      "stars": 3104,
       "desc": ""
-    },
-    {
-      "name": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2164,
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
       "name": "mino-minomushi/NatuPy",
       "url": "https://github.com/mino-minomushi/NatuPy",
-      "stars": 1850,
+      "stars": 2326,
       "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 2170,
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
       "name": "colombo-77/Trapman",
       "url": "https://github.com/colombo-77/Trapman",
-      "stars": 1560,
+      "stars": 1952,
       "desc": "Endless honeypot maze for AI attack agents"
     },
     {
-      "name": "andrewtdiz/anime-pilot",
-      "url": "https://github.com/andrewtdiz/anime-pilot",
-      "stars": 1377,
-      "desc": "An anime character built from code in Clay Engine"
+      "name": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "stars": 1805,
+      "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
     },
     {
       "name": "WindySha/WinDroid",
       "url": "https://github.com/WindySha/WinDroid",
-      "stars": 1354,
+      "stars": 1439,
       "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
     }
   ],
