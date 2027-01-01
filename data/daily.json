@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-31T18:39:53.497Z",
+  "updatedAt": "2027-01-01T00:26:04.537Z",
   "repos": [
-    {
-      "name": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 8334,
-      "desc": "A code-first film studio written in Blood"
-    },
-    {
-      "name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 5832,
-      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-    },
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 4288,
+      "stars": 4374,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
     },
     {
       "name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 4168,
+      "stars": 4309,
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 3583,
+      "stars": 3847,
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 3206,
+      "stars": 3263,
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 2897,
+      "stars": 2977,
       "desc": ""
-    },
-    {
-      "name": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "stars": 2248,
-      "desc": "FTLC is a C and C++ compiler"
     },
     {
       "name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2154,
+      "stars": 2158,
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
-      "name": "brocketdesign/cat-cursor",
-      "url": "https://github.com/brocketdesign/cat-cursor",
-      "stars": 1824,
-      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+      "name": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "stars": 1360,
+      "desc": "An anime character built from code in Clay Engine"
+    },
+    {
+      "name": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "stars": 1338,
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "stars": 1328,
+      "desc": "Endless honeypot maze for AI attack agents"
+    },
+    {
+      "name": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid",
+      "stars": 1298,
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
     }
   ],
   "rates": {
-    "date": "Thu, 31 Dec 2026",
+    "date": "Fri, 01 Jan 2027",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149804
+        "value": 0.149784
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.141265
+        "value": 0.14179
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.341305
+        "value": 24.387309
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.117915
+        "value": 0.11809
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.174646
+        "value": 1.174791
       }
     ]
   }
