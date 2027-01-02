@@ -1,66 +1,66 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-02T03:25:06.765Z",
+  "updatedAt": "2027-01-02T11:23:48.628Z",
   "repos": [
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 5507,
+      "stars": 5865,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 5368,
+      "stars": 5774,
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 3663,
+      "stars": 3774,
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 3154,
+      "stars": 3170,
       "desc": ""
-    },
-    {
-      "name": "mino-minomushi/NatuPy",
-      "url": "https://github.com/mino-minomushi/NatuPy",
-      "stars": 2584,
-      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
     },
     {
       "name": "colombo-77/Trapman",
       "url": "https://github.com/colombo-77/Trapman",
-      "stars": 2543,
+      "stars": 2871,
       "desc": "Endless honeypot maze for AI attack agents"
     },
     {
-      "name": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2177,
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+      "name": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "stars": 2849,
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
     },
     {
       "name": "anomalyco/bleed",
       "url": "https://github.com/anomalyco/bleed",
-      "stars": 2149,
+      "stars": 2417,
       "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
     },
     {
-      "name": "WindySha/WinDroid",
-      "url": "https://github.com/WindySha/WinDroid",
-      "stars": 1493,
-      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 2183,
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
-      "name": "anomalyco/switchblade",
-      "url": "https://github.com/anomalyco/switchblade",
-      "stars": 1435,
-      "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
+      "name": "destacalestari56/wan-motion-review",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "stars": 1667,
+      "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
+    },
+    {
+      "name": "indahcajames65/wan-video-cost-comparison",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "stars": 1610,
+      "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. "
     }
   ],
   "rates": {
