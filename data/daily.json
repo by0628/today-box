@@ -1,96 +1,96 @@
 {
   "sample": false,
-  "updatedAt": "2027-01-01T22:41:30.446Z",
+  "updatedAt": "2027-01-02T03:25:06.765Z",
   "repos": [
     {
       "name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
-      "stars": 5286,
+      "stars": 5507,
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 5188,
+      "stars": 5368,
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
-    },
-    {
-      "name": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "stars": 5185,
-      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
     },
     {
       "name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 3624,
+      "stars": 3663,
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
     },
     {
       "name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 3134,
+      "stars": 3154,
       "desc": ""
     },
     {
       "name": "mino-minomushi/NatuPy",
       "url": "https://github.com/mino-minomushi/NatuPy",
-      "stars": 2466,
+      "stars": 2584,
       "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
     },
     {
       "name": "colombo-77/Trapman",
       "url": "https://github.com/colombo-77/Trapman",
-      "stars": 2295,
+      "stars": 2543,
       "desc": "Endless honeypot maze for AI attack agents"
     },
     {
       "name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars": 2172,
+      "stars": 2177,
       "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
     },
     {
       "name": "anomalyco/bleed",
       "url": "https://github.com/anomalyco/bleed",
-      "stars": 2047,
+      "stars": 2149,
       "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
     },
     {
       "name": "WindySha/WinDroid",
       "url": "https://github.com/WindySha/WinDroid",
-      "stars": 1472,
+      "stars": 1493,
       "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
+    },
+    {
+      "name": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade",
+      "stars": 1435,
+      "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
     }
   ],
   "rates": {
-    "date": "Fri, 01 Jan 2027",
+    "date": "Sat, 02 Jan 2027",
     "base": "CNY",
     "items": [
       {
         "code": "USD",
         "name": "美元",
-        "value": 0.149784
+        "value": 0.149713
       },
       {
         "code": "EUR",
         "name": "欧元",
-        "value": 0.14179
+        "value": 0.141575
       },
       {
         "code": "JPY",
         "name": "日元",
-        "value": 24.387309
+        "value": 24.364076
       },
       {
         "code": "GBP",
         "name": "英镑",
-        "value": 0.11809
+        "value": 0.117967
       },
       {
         "code": "HKD",
         "name": "港币",
-        "value": 1.174791
+        "value": 1.174104
       }
     ]
   }
